@@ -1,0 +1,11 @@
+
+AI Brainstorming Log (for submission)
+-------------------------------------
+[User] I need to design event reporting for a campus event platform. What data should I track?
+[AI] Track events, students, registrations, attendance, feedback. Include timestamps and unique constraints.
+[User] Recommend endpoints for registration and reporting.
+[AI] Use REST endpoints: POST /events, POST /events/{id}/register, POST /events/{id}/attendance, GET /reports/...
+[User] How to compute attendance percentage?
+[AI] attendance_percent = present_count / registration_count * 100; handle divide-by-zero.
+[User] Any bonus reports?
+[AI] Top N active students by attendance; filter reports by event_type.

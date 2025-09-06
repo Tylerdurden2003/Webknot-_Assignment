@@ -1,0 +1,24 @@
+Report outputs generated from sample DB
+
+--- registrations ---
+id,title,event_type,college,registrations
+1,Intro to AI,workshop,Alpha College,2
+2,Coding Fest,fest,Alpha College,2
+3,Cloud Seminar,seminar,Beta Institute,1
+
+--- attendance_event1 ---
+registered,present,attendance_percent
+2,2,100.0
+
+--- avg_feedback ---
+id,title,avg_rating,feedback_count
+3,Cloud Seminar,5.0,1
+1,Intro to AI,4.5,2
+2,Coding Fest,3.0,1
+
+--- top_students ---
+id,name,college,attended
+1,Abhinav Gopal P,Alpha College,1
+2,Priya Sharma,Alpha College,1
+3,Rohan Verma,Beta Institute,1
+
